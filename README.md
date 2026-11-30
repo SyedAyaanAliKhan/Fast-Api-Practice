@@ -14,6 +14,8 @@
 
 ## 📖 About
 
+> 📺 **Note:** This is a learning project. I built it side by side while following a FastAPI tutorial on YouTube, experimenting with the code and extending it along the way.
+
 This project began as a plain Python script running raw SQL (`SELECT * FROM ...`) against a database. Over time it grew into a complete REST API, with each stage adding a layer of structure and safety:
 
 | Stage | What changed | Why it mattered |
@@ -99,8 +101,8 @@ Deleting a user cascades to their posts and votes, and deleting a post cascades 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/SyedAyaanAliKhan/Fast-Api-Practice.git
+cd Fast-Api-Practice
 ```
 
 ### 2. Create and activate a virtual environment
@@ -280,8 +282,8 @@ Distributed under the MIT License. See `LICENSE` for details.
 
 ## 👤 Author
 
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
+**Syed Ayaan Ali Khan**
+GitHub: [@SyedAyaanAliKhan](https://github.com/SyedAyaanAliKhan)
 
 ---
 
