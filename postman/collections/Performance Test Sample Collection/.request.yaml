@@ -1,0 +1,18 @@
+$kind: http-request
+name: ""
+url: http://127.0.0.1:8000/post
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Hello im ayaan\",\r
+
+    \    \"body\": \"Im here to talk about the membership\",\r
+
+    \    \"published\": false,\r
+
+    \    \"rating\": 9\r
+
+    }"
+order: 1000
