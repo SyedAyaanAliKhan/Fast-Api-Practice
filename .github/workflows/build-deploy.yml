@@ -24,7 +24,7 @@ jobs:
         image: postgres
         env:
           POSTGRES_PASSWORD: password123
-          POSTGRES_DB: fastapi_test
+          POSTGRES_DB: fastapi
         ports:
           - 5432:5432
         options: >-
@@ -48,6 +48,9 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r requirements.txt
+
+      - name: Create test database
+        run: PGPASSWORD=password123 psql -h localhost -U postgres -c "CREATE DATABASE fastapi_test;"
 
       - name: Run pytest
         run: |
